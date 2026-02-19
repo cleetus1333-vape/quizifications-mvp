@@ -7,10 +7,14 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.44.2",
+    "@anthropic-ai/sdk": "^0.27.3",
+    "@supabase/supabase-js": "^2.97.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
-    "@anthropic-ai/sdk": "^0.27.3"
+    "multer": "^2.0.2",
+    "pdf-parse": "^2.4.5",
+    "tesseract.js": "^7.0.0",
+    "web-push": "^3.6.7"
   }
 }
